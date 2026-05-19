@@ -1,0 +1,132 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dhruv · Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <a href="#home" class="logo">Dhruv<span>.</span></a>
+    <nav class="nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="hero-tag">👋 Hello, I''m</p>
+      <h1>Dhruv</h1>
+      <h2>AI-powered <span>Web Designer</span></h2>
+      <p class="hero-desc">
+        I design and build modern websites using the power of AI and
+        creative design. Clean code, beautiful interfaces, smart workflows.
+      </p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn btn-primary">Hire Me</a>
+        <a href="#about" class="btn btn-outline">Know More</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <div class="avatar">D</div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <h2 class="section-title">About <span>Me</span></h2>
+    <div class="about-grid">
+      <div class="about-card reveal">
+        <div class="about-icon">🎨</div>
+        <h3>Designer</h3>
+        <p>I craft clean, modern UI with a focus on user experience.</p>
+      </div>
+      <div class="about-card reveal">
+        <div class="about-icon">💻</div>
+        <h3>Developer</h3>
+        <p>Frontend code that is fast, responsive and easy to maintain.</p>
+      </div>
+      <div class="about-card reveal">
+        <div class="about-icon">🤖</div>
+        <h3>AI Enthusiast</h3>
+        <p>I use AI tools to design smarter and ship websites faster.</p>
+      </div>
+    </div>
+    <p class="about-text reveal">
+      Hi, I''m Dhruv — a passionate web designer who blends creativity with
+      AI to deliver websites that look great and perform even better.
+      I love turning ideas into clean, interactive experiences.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills" id="skills">
+    <h2 class="section-title">My <span>Skills</span></h2>
+    <div class="skills-grid">
+      <div class="skill reveal">
+        <div class="skill-head"><span>HTML5</span><span>95%</span></div>
+        <div class="bar"><div class="fill" data-width="95"></div></div>
+      </div>
+      <div class="skill reveal">
+        <div class="skill-head"><span>CSS3</span><span>90%</span></div>
+        <div class="bar"><div class="fill" data-width="90"></div></div>
+      </div>
+      <div class="skill reveal">
+        <div class="skill-head"><span>JavaScript</span><span>80%</span></div>
+        <div class="bar"><div class="fill" data-width="80"></div></div>
+      </div>
+      <div class="skill reveal">
+        <div class="skill-head"><span>Web Design</span><span>88%</span></div>
+        <div class="bar"><div class="fill" data-width="88"></div></div>
+      </div>
+      <div class="skill reveal">
+        <div class="skill-head"><span>AI Tools</span><span>85%</span></div>
+        <div class="bar"><div class="fill" data-width="85"></div></div>
+      </div>
+      <div class="skill reveal">
+        <div class="skill-head"><span>Responsive Design</span><span>92%</span></div>
+        <div class="bar"><div class="fill" data-width="92"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <h2 class="section-title">Get In <span>Touch</span></h2>
+    <p class="contact-sub">Have a project in mind? Let''s talk!</p>
+    <div class="contact-wrap">
+      <div class="contact-info">
+        <div class="info-item"><span>📧</span> dhruv@email.com</div>
+        <div class="info-item"><span>📱</span> +91 00000 00000</div>
+        <div class="info-item"><span>📍</span> India</div>
+      </div>
+      <form class="contact-form" onsubmit="event.preventDefault(); alert(''Thanks! I will get back to you soon.'');">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2026 Dhruv · Designed with ❤ &amp; AI</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
